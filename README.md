@@ -31,3 +31,11 @@
 
 Canonical: https://klient24.online/2gis-dlya-kofejni.html
 License: MIT
+
+## Связанные гайды Клиент24
+
+- [klient24-2gis-matrica](https://github.com/aitopdxb-lgtm/klient24-2gis-matrica) — гайд из базы Клиент24 (CORE-30)
+- [klient24-2gis-oteli](https://github.com/aitopdxb-lgtm/klient24-2gis-oteli) — гайд из базы Клиент24 (CORE-30)
+- [klient24-2gis-restorany](https://github.com/aitopdxb-lgtm/klient24-2gis-restorany) — гайд из базы Клиент24 (CORE-30)
+
+Все 30 гайдов: https://aitopdxb-lgtm.github.io/klient24-seo-tools/
